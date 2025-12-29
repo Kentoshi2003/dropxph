@@ -1,0 +1,498 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modern Futuristic Design System - 60% Orange / 30% White / 10% Black */
+
+@layer base {
+  :root {
+    /* Core palette - 60/30/10 scheme */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 8%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 8%;
+
+    /* Primary - Vibrant Orange (60%) */
+    --primary: 24 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 24 100% 60%;
+
+    /* Secondary - Clean White tones (30%) */
+    --secondary: 30 20% 96%;
+    --secondary-foreground: 0 0% 8%;
+
+    /* Muted - Soft grays */
+    --muted: 30 10% 94%;
+    --muted-foreground: 0 0% 40%;
+
+    /* Accent - Orange tinted */
+    --accent: 24 100% 95%;
+    --accent-foreground: 24 100% 45%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 15% 90%;
+    --input: 30 15% 90%;
+    --ring: 24 100% 50%;
+
+    --radius: 1rem;
+
+    /* Sidebar */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 8%;
+    --sidebar-primary: 24 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 20% 96%;
+    --sidebar-accent-foreground: 0 0% 8%;
+    --sidebar-border: 30 15% 90%;
+    --sidebar-ring: 24 100% 50%;
+
+    /* Chart colors - Orange spectrum */
+    --chart-1: 24 100% 50%;
+    --chart-2: 30 100% 55%;
+    --chart-3: 36 100% 50%;
+    --chart-4: 18 100% 50%;
+    --chart-5: 0 0% 30%;
+
+    --sidebar: 0 0% 100%;
+
+    /* Typography */
+    --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    --font-serif: 'Playfair Display', ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Modern shadows with orange tint */
+    --shadow-2xs: 0 1px 2px 0 hsl(24 50% 10% / 0.03);
+    --shadow-xs: 0 1px 3px 0 hsl(24 50% 10% / 0.04);
+    --shadow-sm: 0 2px 4px -1px hsl(24 50% 10% / 0.06), 0 1px 2px -1px hsl(24 50% 10% / 0.04);
+    --shadow: 0 4px 6px -1px hsl(24 50% 10% / 0.08), 0 2px 4px -2px hsl(24 50% 10% / 0.04);
+    --shadow-md: 0 6px 12px -2px hsl(24 50% 10% / 0.1), 0 3px 6px -3px hsl(24 50% 10% / 0.06);
+    --shadow-lg: 0 12px 24px -4px hsl(24 50% 10% / 0.12), 0 6px 12px -6px hsl(24 50% 10% / 0.08);
+    --shadow-xl: 0 20px 40px -8px hsl(24 50% 10% / 0.15), 0 10px 20px -10px hsl(24 50% 10% / 0.1);
+    --shadow-2xl: 0 32px 64px -12px hsl(24 50% 10% / 0.2);
+    
+    /* Neon orange glow shadows */
+    --shadow-neon: 0 0 20px hsl(24 100% 50% / 0.4);
+    --shadow-neon-lg: 0 0 40px hsl(24 100% 50% / 0.5);
+
+    --tracking-normal: 0em;
+    --spacing: 0.25rem;
+  }
+
+  .dark {
+    --background: 0 0% 5%;
+    --foreground: 0 0% 98%;
+
+    --card: 0 0% 8%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 24 100% 55%;
+    --primary-foreground: 0 0% 5%;
+    --primary-glow: 24 100% 65%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 0 0% 18%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 24 50% 12%;
+    --accent-foreground: 24 100% 65%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 24 100% 55%;
+
+    --sidebar-background: 0 0% 8%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 24 100% 55%;
+    --sidebar-primary-foreground: 0 0% 5%;
+    --sidebar-accent: 0 0% 15%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 24 100% 55%;
+
+    --chart-1: 24 100% 60%;
+    --chart-2: 30 100% 60%;
+    --chart-3: 36 100% 55%;
+    --chart-4: 18 100% 55%;
+    --chart-5: 0 0% 50%;
+
+    --sidebar: 0 0% 8%;
+
+    --shadow-2xs: 0 1px 2px 0 hsl(0 0% 0% / 0.15);
+    --shadow-xs: 0 1px 3px 0 hsl(0 0% 0% / 0.2);
+    --shadow-sm: 0 2px 4px -1px hsl(0 0% 0% / 0.25), 0 1px 2px -1px hsl(0 0% 0% / 0.2);
+    --shadow: 0 4px 6px -1px hsl(0 0% 0% / 0.3), 0 2px 4px -2px hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 6px 12px -2px hsl(0 0% 0% / 0.35), 0 3px 6px -3px hsl(0 0% 0% / 0.25);
+    --shadow-lg: 0 12px 24px -4px hsl(0 0% 0% / 0.4), 0 6px 12px -6px hsl(0 0% 0% / 0.3);
+    --shadow-xl: 0 20px 40px -8px hsl(0 0% 0% / 0.45), 0 10px 20px -10px hsl(0 0% 0% / 0.35);
+    --shadow-2xl: 0 32px 64px -12px hsl(0 0% 0% / 0.5);
+    
+    --shadow-neon: 0 0 25px hsl(24 100% 55% / 0.5);
+    --shadow-neon-lg: 0 0 50px hsl(24 100% 55% / 0.6);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "cv11", "ss01";
+    font-variation-settings: "opsz" 32;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-sans font-bold tracking-tight;
+  }
+
+  /* Enhanced focus styles with neon glow */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-primary ring-offset-2 ring-offset-background;
+    box-shadow: var(--shadow-neon);
+  }
+}
+
+@layer components {
+  /* Floating element animation */
+  .floating {
+    animation: floating 3s ease-in-out infinite;
+  }
+  
+  @keyframes floating {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+  }
+
+  /* Floating with delay variants */
+  .floating-delay-1 { animation-delay: 0.5s; }
+  .floating-delay-2 { animation-delay: 1s; }
+  .floating-delay-3 { animation-delay: 1.5s; }
+
+  /* Glass morphism effect with orange tint */
+  .glass {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50;
+  }
+
+  .glass-dark {
+    @apply bg-foreground/80 backdrop-blur-xl border border-foreground/20;
+  }
+
+  /* Gradient text with neon orange */
+  .gradient-text {
+    @apply bg-gradient-to-r from-primary via-accent-foreground to-primary bg-clip-text text-transparent;
+  }
+
+  .gradient-text-neon {
+    background: linear-gradient(135deg, hsl(24 100% 50%), hsl(36 100% 50%), hsl(24 100% 55%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Animated underline */
+  .animated-underline {
+    @apply relative;
+  }
+  
+  .animated-underline::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-full h-0.5 bg-primary origin-bottom-right transition-transform duration-300 scale-x-0;
+  }
+  
+  .animated-underline:hover::after {
+    @apply origin-bottom-left scale-x-100;
+  }
+
+  /* Hover lift effect - enhanced */
+  .hover-lift {
+    @apply transition-all duration-300 ease-out;
+  }
+  
+  .hover-lift:hover {
+    @apply -translate-y-2;
+    box-shadow: var(--shadow-xl);
+  }
+
+  /* Hover scale effect */
+  .hover-scale {
+    @apply transition-transform duration-300 ease-out;
+  }
+  
+  .hover-scale:hover {
+    @apply scale-105;
+  }
+
+  /* Neon glow hover */
+  .hover-neon {
+    @apply transition-all duration-300;
+  }
+  
+  .hover-neon:hover {
+    box-shadow: var(--shadow-neon);
+  }
+
+  /* Shimmer loading effect */
+  .shimmer {
+    @apply relative overflow-hidden;
+  }
+  
+  .shimmer::after {
+    content: '';
+    @apply absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-card/60 to-transparent;
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    100% { transform: translateX(100%); }
+  }
+
+  /* Glow effect */
+  .glow {
+    @apply relative;
+  }
+  
+  .glow::before {
+    content: '';
+    @apply absolute -inset-1 bg-gradient-to-r from-primary/30 to-accent-foreground/30 rounded-xl blur-lg opacity-0 transition-opacity duration-300;
+  }
+  
+  .glow:hover::before {
+    @apply opacity-100;
+  }
+
+  /* Card hover effect - enhanced with neon */
+  .card-hover {
+    @apply transition-all duration-300;
+  }
+  
+  .card-hover:hover {
+    @apply -translate-y-1 border-primary/50;
+    box-shadow: var(--shadow-lg), 0 0 20px hsl(24 100% 50% / 0.1);
+  }
+
+  /* Product card floating effect */
+  .product-float {
+    @apply transition-all duration-500 ease-out;
+  }
+  
+  .product-float:hover {
+    @apply -translate-y-3;
+    box-shadow: 0 25px 50px -12px hsl(24 100% 50% / 0.25);
+  }
+
+  /* Pulse dot - orange */
+  .pulse-dot {
+    @apply relative;
+  }
+  
+  .pulse-dot::after {
+    content: '';
+    @apply absolute -top-1 -right-1 w-3 h-3 bg-primary rounded-full;
+    animation: pulse-ring 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes pulse-ring {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.2); }
+  }
+
+  /* Modern gradient backgrounds */
+  .bg-gradient-primary {
+    @apply bg-gradient-to-br from-primary/10 via-accent/30 to-background;
+  }
+
+  .bg-gradient-hero {
+    background: linear-gradient(135deg, hsl(24 100% 50% / 0.08) 0%, hsl(0 0% 100%) 50%, hsl(24 100% 50% / 0.05) 100%);
+  }
+
+  .bg-gradient-radial {
+    background: radial-gradient(ellipse at top, hsl(24 100% 95%) 0%, hsl(var(--background)) 70%);
+  }
+
+  .bg-gradient-cta {
+    background: linear-gradient(135deg, hsl(24 100% 50%) 0%, hsl(24 100% 45%) 50%, hsl(30 100% 50%) 100%);
+  }
+
+  /* Parallax background */
+  .parallax-bg {
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+  /* Section divider */
+  .section-divider {
+    @apply relative;
+  }
+  
+  .section-divider::after {
+    content: '';
+    @apply absolute bottom-0 left-1/2 -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-transparent via-primary to-transparent rounded-full;
+  }
+
+  /* Stagger animation children */
+  .stagger-children > * {
+    @apply opacity-0;
+    animation: fade-in-up 0.5s ease-out forwards;
+  }
+  
+  .stagger-children > *:nth-child(1) { animation-delay: 0ms; }
+  .stagger-children > *:nth-child(2) { animation-delay: 100ms; }
+  .stagger-children > *:nth-child(3) { animation-delay: 200ms; }
+  .stagger-children > *:nth-child(4) { animation-delay: 300ms; }
+  .stagger-children > *:nth-child(5) { animation-delay: 400ms; }
+  .stagger-children > *:nth-child(6) { animation-delay: 500ms; }
+  .stagger-children > *:nth-child(7) { animation-delay: 600ms; }
+  .stagger-children > *:nth-child(8) { animation-delay: 700ms; }
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Button neon effect */
+  .btn-neon {
+    @apply relative overflow-hidden transition-all duration-300;
+  }
+  
+  .btn-neon::before {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-r from-primary/0 via-primary-foreground/20 to-primary/0 -translate-x-full;
+    animation: btn-shine 3s infinite;
+  }
+
+  @keyframes btn-shine {
+    100% { transform: translateX(100%); }
+  }
+
+  /* Modern input focus */
+  .input-modern:focus {
+    box-shadow: 0 0 0 3px hsl(24 100% 50% / 0.2), var(--shadow-neon);
+  }
+
+  /* Floating cart widget */
+  .floating-widget {
+    @apply fixed bottom-6 right-6 z-50;
+    animation: bounce-in 0.5s ease-out;
+  }
+
+  @keyframes bounce-in {
+    0% { transform: scale(0); opacity: 0; }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); opacity: 1; }
+  }
+
+  /* Page transition fade */
+  .page-transition {
+    animation: page-fade-in 0.4s ease-out;
+  }
+
+  @keyframes page-fade-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Category icon hover */
+  .category-hover {
+    @apply transition-all duration-300;
+  }
+  
+  .category-hover:hover {
+    @apply -translate-y-2 shadow-lg;
+    box-shadow: 0 15px 30px -10px hsl(24 100% 50% / 0.2);
+  }
+
+  .category-hover:hover .category-icon {
+    @apply scale-110;
+    filter: drop-shadow(0 0 10px hsl(24 100% 50% / 0.5));
+  }
+
+  /* Testimonial card */
+  .testimonial-card {
+    @apply bg-card rounded-2xl p-6 border-2 border-transparent transition-all duration-300;
+  }
+  
+  .testimonial-card:hover {
+    @apply border-primary/30;
+    box-shadow: 0 20px 40px -15px hsl(24 100% 50% / 0.15);
+  }
+
+  /* Social icon hover */
+  .social-icon {
+    @apply transition-all duration-300;
+  }
+  
+  .social-icon:hover {
+    @apply text-primary scale-110;
+    filter: drop-shadow(0 0 8px hsl(24 100% 50% / 0.5));
+  }
+}
+
+@layer utilities {
+  /* Text balance for headings */
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Better line height for reading */
+  .leading-relaxed-lg {
+    line-height: 1.8;
+  }
+
+  /* Smooth transitions */
+  .transition-smooth {
+    @apply transition-all duration-300 ease-out;
+  }
+
+  /* Hide scrollbar but keep functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Neon text shadow */
+  .text-neon {
+    text-shadow: 0 0 10px hsl(24 100% 50% / 0.5), 0 0 20px hsl(24 100% 50% / 0.3);
+  }
+
+  /* Touch-friendly button size */
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
